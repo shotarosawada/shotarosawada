@@ -1,4 +1,10 @@
-## Hi there 👋
+# Sawada Shotaro (澤田章太郎)
+
+Also known as:
+- sawada
+- 澤田
+- さわだ
+- s-sawa
 
 <!--
 **shotarosawada/shotarosawada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
